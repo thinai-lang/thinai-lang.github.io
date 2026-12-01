@@ -25,6 +25,20 @@ descriptive: Thinai does not execute them or verify that their text is true.
 Prefer not to repeat relationships already expressed by structured clauses such
 as `invokes`, `emits`, or `transition`.
 
+Validating behavior would mean executing it, which would turn the model into a
+programming language — with a runtime, execution semantics, and the
+implementation detail that follows. The people who need to read the model,
+domain experts and architects, would be reading code.
+
+Thinai validates what a model is responsible for: references resolve,
+transitions bind to declared fields and states, states are reachable,
+cross-context collaboration goes through declared contracts, and modules expose
+what is used. Whether a `precondition` names the right state, or a
+`postcondition` is the one the business means, is a question for the
+implementation: code, tests, and the people who own the domain. That is the
+balance — enough validation to keep the model honest, and no more than a model
+should carry.
+
 ## Aggregate Effects and Application Services
 
 An ordinary application-service method is a command operation. It coordinates
