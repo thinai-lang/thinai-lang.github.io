@@ -9,7 +9,8 @@ descriptive; structured clauses such as `invokes`, `emits`, and `transition`
 provide navigable semantic relationships.
 
 Quoted specifications can link to methods, parameters, repositories, domain
-types, and fields by surrounding a qualified name with `[[` and `]]`. A link
+types, enum values, and fields by surrounding a qualified name with `[[` and
+`]]`. A link
 identifies a model element; it does not evaluate an expression or invoke the method. Plain
 quoted specifications remain unlinked text. Use triple double quotes for multiline
 specification blocks, or keep single or double quotes; the formatter normalizes
