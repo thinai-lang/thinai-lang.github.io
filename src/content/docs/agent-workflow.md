@@ -21,10 +21,10 @@ All three read the same model. The model remains the source of truth.
 ## Behavior specifications
 
 The model validates structure; it does not validate behavior text. Code is where
-behavior is verified — tests are the only thing that can confirm a precondition
-holds or a postcondition is honoured. An agent's job is to keep the two pointed
-at each other: read the model, write the code, and use the diagnostics to catch
-structural mistakes before they reach review.
+behavior is verified — tests confirm that a precondition holds or a postcondition
+is honoured. An agent's job is to keep the code and the model pointed at each
+other: read the model, write the code, and use the diagnostics to catch structural
+mistakes before they reach review.
 
 ## Agent skill
 
